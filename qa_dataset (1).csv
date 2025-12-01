@@ -1,0 +1,9 @@
+question,answer
+what is ai?,Artificial Intelligence (AI) is a branch of computer science that makes machines think and act like humans.
+what is machine learning?,Machine Learning is a part of AI that helps machines learn from data.
+what is nlp?,NLP stands for Natural Language Processing. It allows computers to understand human language.
+who are you?,I am a simple QA chatbot created to help answer basic questions.
+what is python?,"Python is a popular programming language used for AI, data science, automation and web development."
+how are you?,"I am just a program, but I am functioning correctly!"
+what is data science?,"Data science is the field that uses data to extract insights, build models, and solve problems."
+bye,Goodbye! Have a great day.
